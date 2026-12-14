@@ -82,7 +82,7 @@ export const portfolioData = {
     languages: [
       { name: 'English', level: 'Native-level proficiency' },
       { name: 'Swahili', level: 'Native proficiency' },
-      { name: 'French', level: 'B1, progressing towards B2' },
+      { name: 'French', level: 'B2' },
     ],
     headline: 'Building software that solves real-world problems.',
     intro:
